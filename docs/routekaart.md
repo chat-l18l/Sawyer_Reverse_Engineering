@@ -13,7 +13,8 @@ De werkvolgorde wordt bepaald door aantoonbare resultaten. De originele Intera-o
 
 ## Eerst oppakken
 
-- [ ] Leg Intera-/ROS-versies en de procedure voor één reproduceerbaar traject vast (**R1**).
+- [ ] Geef beide Sawyers een lab-ID, koppel hun originele schijven aan die ID's en inventariseer het SDK-archief (**R4**, **R5**).
+- [ ] Controleer per robot de huidige Intera-/ROS-versies en telemetrie. Leg de procedure en het resultaat van een referentietraject per getest exemplaar vast (**R1**, **O5**).
 - [ ] Maak een topologieschets met controlleraanduidingen en het beoogde meetpunt (**R2**, **R3**).
 - [ ] Controleer zichtbaarheid en timing op dat meetpunt, en maak de twee runs uit het [meetplan](meetplan.md) (**H1**, **H2**).
 - [ ] Laat de tweede engineer de veldconversie uit het meetverslag op de controlerun toepassen; werk daarna het [register](onderzoeksregister.md) bij.
