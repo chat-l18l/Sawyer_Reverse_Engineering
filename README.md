@@ -22,6 +22,8 @@ Wij zijn **Edwin en Martin**, engineers en onderzoekers bij het **Fontys Lectora
 
 De Sawyer is een **cobot**: de oorspronkelijke robot is ontworpen om een werkruimte met mensen te delen. Kenmerkend is de krachtterugkoppeling. De arm kan voelen hoe hard hij tegen een werkstuk drukt en kan een duw van een operator waarnemen, zodat die een handeling kan onderbreken.
 
+De arm heeft **7 vrijheidsgraden**, een reikwijdte van **1 m** en een opgegeven draagvermogen van **4 kg**. De [modelspecificaties](docs/specificaties.md) beschrijven ook de aandrijving, de krachtmeting per gewricht en de camera’s in de kop en de pols.
+
 Ons onderzoek richt zich op de laag van sensoren en motion controllers tot de ROS 2-API. Koppelterugmelding uit een gewricht kunnen lezen hoort daarbij. Beslissen dat een duw betekent ‘onderbreek deze taak’ is gedrag uit een hogere softwarelaag en valt voorlopig buiten het onderzoek. Ook de Intera 5-gebruikersinterface, met cameraherkenning en het via aanwijzen en klikken programmeren van gedragsbomen (*behaviour trees*), valt voorlopig buiten scope. De eigenschappen van de oorspronkelijke cobot zijn geen aangetoonde eigenschappen van onze nieuwe firmware.
 
 ## Waar staan we?
